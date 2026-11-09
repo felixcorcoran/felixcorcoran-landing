@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Radar comercial · miniatura del portfolio</title>
+<!-- Miniatura de «Radar comercial» en el portfolio: 1200 × 750. Misma tipografía
+     que las de felixcorcoran.es y el diagnóstico, pero con paleta propia
+     (verde noche y menta, con los anillos de un radar) para distinguirse. -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;600&display=block" rel="stylesheet">
+<style>
+	html, body { margin: 0; background: #07130f; }
+	.card {
+		position: relative;
+		width: 1200px;
+		height: 750px;
+		overflow: hidden;
+		background: radial-gradient(900px 700px at 100% 100%, #0d2a21, #07130f 70%);
+		font-family: 'Sora', sans-serif;
+		color: #e8f5ef;
+	}
+	/* Anillos del radar y el barrido, en la esquina */
+	.radar {
+		position: absolute;
+		right: -250px;
+		bottom: -390px;
+		width: 760px;
+		height: 760px;
+		border-radius: 50%;
+		background:
+			repeating-radial-gradient(circle, transparent 0 94px, rgb(110 231 183 / 0.16) 94px 96px),
+			conic-gradient(from 200deg, rgb(110 231 183 / 0) 0deg, rgb(110 231 183 / 0.22) 50deg, rgb(110 231 183 / 0) 51deg);
+	}
+	.radar::before, .radar::after {
+		content: '';
+		position: absolute;
+		background: rgb(110 231 183 / 0.12);
+	}
+	.radar::before { left: 50%; top: 0; bottom: 0; width: 2px; }
+	.radar::after { top: 50%; left: 0; right: 0; height: 2px; }
+	.blip {
+		position: absolute;
+		width: 12px;
+		height: 12px;
+		border-radius: 50%;
+		background: #6ee7b7;
+		box-shadow: 0 0 0 8px rgb(110 231 183 / 0.15), 0 0 28px rgb(110 231 183 / 0.8);
+	}
+	.logo {
+		position: absolute;
+		left: 80px;
+		top: 84px;
+		font-size: 28px;
+		letter-spacing: -0.025em;
+	}
+	.logo .first { font-weight: 300; color: rgb(232 245 239 / 0.75); }
+	.logo .last { font-weight: 600; }
+	h1 {
+		position: absolute;
+		left: 80px;
+		top: 290px;
+		margin: 0;
+		font-weight: 400;
+		font-size: 64px;
+		line-height: 1.12;
+		letter-spacing: -0.035em;
+	}
+	h1 u {
+		text-decoration: underline;
+		text-decoration-color: #6ee7b7;
+		text-decoration-thickness: 3px;
+		text-underline-offset: 14px;
+	}
+	.note {
+		position: absolute;
+		left: 80px;
+		top: 640px;
+		margin: 0;
+		font-weight: 300;
+		font-size: 22px;
+		color: rgb(232 245 239 / 0.6);
+	}
+</style>
+</head>
+<body>
+	<div class="card">
+		<div class="radar"></div>
+		<span class="blip" style="right: 270px; bottom: 210px"></span>
+		<span class="blip" style="right: 110px; bottom: 90px; opacity: .6"></span>
+		<div class="logo"><span class="first">felix</span><span class="last">corcoran</span></div>
+		<h1>Every morning, <u>who to contact</u><br>and why.</h1>
+		<p class="note">Lead radar · Local businesses with a verifiable issue on their website or Google listing</p>
+	</div>
+</body>
+</html>

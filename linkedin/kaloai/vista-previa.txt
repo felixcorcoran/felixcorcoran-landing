@@ -1,0 +1,24 @@
+KaloAI · vista previa al compartir
+==================================
+
+1. Sube og.jpg a la carpeta images/ de KaloAI en InfinityFree
+   (htdocs/images/og.jpg), junto a logo.png.
+
+2. En views/templates/header.php, justo debajo de la línea <title>…</title>,
+   pega esto:
+
+    <meta name="description" content="Recetas creadas con IA según tus calorías, objetivos e intolerancias, con plan semanal, inventario y lista de la compra. Para usuarios y nutricionistas.">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="KaloAI">
+    <meta property="og:title" content="KaloAI | Planificación Alimentaria Inteligente">
+    <meta property="og:description" content="Recetas creadas con IA según tus calorías, objetivos e intolerancias, con plan semanal, inventario y lista de la compra.">
+    <meta property="og:url" content="https://kaloai.infinityfreeapp.com/">
+    <meta property="og:image" content="https://kaloai.infinityfreeapp.com/images/og.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
+
+Aviso: InfinityFree pone una verificación con JavaScript delante de la web.
+Los robots de LinkedIn y WhatsApp se quedan en ella y no ven estas etiquetas;
+el de Facebook sí pasa. La vista previa funcionará en LinkedIn y WhatsApp
+cuando KaloAI esté en un hosting sin esa verificación.

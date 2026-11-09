@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>KaloAI · imagen de vista previa</title>
+<!-- Vista previa al compartir KaloAI (og:image), 1200 × 630. Con la identidad
+     de la app: turquesa (teal de Tailwind), su logo y Plus Jakarta Sans. -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Plus+Jakarta+Sans:wght@700;800&display=block" rel="stylesheet">
+<style>
+	html, body { margin: 0; background: #f0fdfa; }
+	.card {
+		position: relative;
+		width: 1200px;
+		height: 630px;
+		overflow: hidden;
+		background: linear-gradient(135deg, #ffffff 0%, #f0fdfa 55%, #ccfbf1 100%);
+		font-family: 'Inter', sans-serif;
+		color: #134e4a;
+	}
+	.card::before {
+		content: '';
+		position: absolute;
+		right: -180px;
+		bottom: -260px;
+		width: 720px;
+		height: 720px;
+		border-radius: 50%;
+		background: radial-gradient(closest-side, rgb(20 184 166 / 0.28), rgb(20 184 166 / 0));
+	}
+	.logo { position: absolute; left: 80px; top: 70px; height: 64px; }
+	h1 {
+		position: absolute;
+		left: 80px;
+		top: 210px;
+		margin: 0;
+		font-family: 'Plus Jakarta Sans', sans-serif;
+		font-weight: 800;
+		font-size: 66px;
+		line-height: 1.08;
+		letter-spacing: -0.03em;
+		color: #0f2f2c;
+	}
+	h1 span { color: #0d9488; }
+	.chips { position: absolute; left: 80px; top: 430px; display: flex; gap: 14px; }
+	.chips span {
+		padding: 10px 20px;
+		border-radius: 999px;
+		background: #ffffff;
+		box-shadow: inset 0 0 0 2px #99f6e4;
+		font-size: 22px;
+		font-weight: 500;
+		color: #0f766e;
+	}
+	.note { position: absolute; left: 80px; bottom: 58px; margin: 0; font-size: 22px; color: #3f6b67; }
+</style>
+</head>
+<body>
+	<div class="card">
+		<img class="logo" src="logo.png" alt="KaloAI">
+		<h1>Recetas creadas con IA<br><span>para tu plan de nutrición.</span></h1>
+		<div class="chips"><span>Intolerancias</span><span>Objetivos</span><span>Plan semanal</span><span>Lista de la compra</span></div>
+		<p class="note">Para usuarios y nutricionistas · kaloai.infinityfreeapp.com</p>
+	</div>
+</body>
+</html>
