@@ -18,7 +18,7 @@ export const legal = {
 	 */
 	hosting: 'Vercel Inc',
 	/** Última revisión de los textos legales (AAAA-MM-DD). */
-	updated: '2026-10-07',
+	updated: '2026-12-19',
 };
 
 /** Qué falta por rellenar (para los avisos del build). */
