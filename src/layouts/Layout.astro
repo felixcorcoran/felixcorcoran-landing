@@ -1,5 +1,6 @@
 ---
 import { Font } from 'astro:assets';
+import Analytics from '@vercel/analytics/astro';
 import '../styles/global.css';
 import { alternatesOf, langOf } from '../i18n';
 
@@ -90,6 +91,7 @@ const alternates = alternatesOf(Astro.url.pathname);
 		<Font cssVariable="--font-sora" preload={[{ weight: 400 }]} />
 
 		{jsonLd && <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />}
+		<Analytics />
 	</head>
 	<body>
 		<slot />

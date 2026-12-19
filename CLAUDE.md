@@ -11,7 +11,8 @@ El `README.md` tiene la estructura completa de `src/`: léelo antes de explorar 
   con `Astro.currentLocale`. Las páginas `src/pages/*` son finas y montan `src/views/*`.
 - CSS propio por componente; Tailwind solo aporta el reset. Paleta y piezas compartidas en
   `src/styles/global.css`.
-- Sin cookies ni scripts de terceros en el navegador (solo Formspree al enviar). Si eso cambia,
+- Sin cookies ni scripts de terceros en el navegador (solo Formspree al enviar y Vercel Web
+  Analytics, sin cookies, para contar visitas). Si eso cambia,
   actualizar `/privacidad`.
 - Si se toca la masa 3D (`src/scripts/mass/*`, `--mass-size`), regenerar los pósters (ver README).
 - Al añadir una página, añadirla a mano a `src/pages/sitemap.xml.ts`.
