@@ -1,0 +1,36 @@
+---
+import LegalLayout from '../../layouts/LegalLayout.astro';
+import { contact } from '../../data/contact';
+---
+
+<LegalLayout
+	title="Nevulo publicador — Félix Corcoran"
+	description="Personal tool that schedules Shorts on the Nevulo Clips YouTube channel using YouTube API Services."
+	eyebrow="YouTube API Services"
+	heading="Nevulo publicador"
+>
+	<p>
+		<strong>Nevulo publicador</strong> is a personal, non-public tool that uses <strong>YouTube API Services</strong>
+		(YouTube Data API v3). It runs only on its owner's computer and uploads and schedules Shorts on one YouTube
+		channel, <strong>Nevulo Clips</strong>, which belongs to the same person. It has no other users, is not sold
+		or distributed, and does not access data from other channels.
+	</p>
+
+	<h2>What it does</h2>
+	<ul>
+		<li>Reads the owner's own vertical video clips from a local folder.</li>
+		<li>Uploads each clip to the owner's channel with <code>videos.insert</code>, scheduled to go public at a set time.</li>
+		<li>Uses <code>channels.list</code> once, at setup, to confirm the channel name.</li>
+	</ul>
+
+	<h2>Legal</h2>
+	<ul>
+		<li><a href="/nevulo-publicador/privacidad">Privacy Policy</a></li>
+		<li><a href="/nevulo-publicador/terminos">Terms of Service</a></li>
+		<li>By using this tool you agree to the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>.</li>
+		<li><a href="https://policies.google.com/privacy">Google Privacy Policy</a></li>
+	</ul>
+
+	<h2>Contact</h2>
+	<p><a href={`mailto:${contact.email}`}>{contact.email}</a></p>
+</LegalLayout>

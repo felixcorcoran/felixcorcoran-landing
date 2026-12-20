@@ -1,0 +1,42 @@
+---
+import LegalLayout from '../../layouts/LegalLayout.astro';
+import { contact } from '../../data/contact';
+---
+
+<LegalLayout
+	title="Terms of Service — Nevulo publicador"
+	description="Terms of use of Nevulo publicador, a personal tool that uses YouTube API Services."
+	eyebrow="Nevulo publicador"
+	heading="Terms of Service"
+>
+	<h2>1. What it is</h2>
+	<p>
+		<a href="/nevulo-publicador">Nevulo publicador</a> is a personal, non-commercial tool that uploads and schedules
+		videos on its owner's YouTube channel using <strong>YouTube API Services</strong>. It is not offered to the public.
+	</p>
+
+	<h2>2. YouTube Terms of Service</h2>
+	<p>
+		By using Nevulo publicador you agree to be bound by the
+		<a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>. Your use of YouTube is also subject to the
+		<a href="https://policies.google.com/privacy">Google Privacy Policy</a>.
+	</p>
+
+	<h2>3. Your content</h2>
+	<p>
+		You are responsible for the videos you upload with the tool and for having the rights to publish them on YouTube.
+	</p>
+
+	<h2>4. Privacy</h2>
+	<p>See the <a href="/nevulo-publicador/privacidad">Privacy Policy</a>.</p>
+
+	<h2>5. Ending use</h2>
+	<p>
+		You can stop using the tool at any time and revoke its access at
+		<a href="https://security.google.com/settings/security/permissions">https://security.google.com/settings/security/permissions</a>.
+	</p>
+
+	<h2>6. Contact</h2>
+	<p><a href={`mailto:${contact.email}`}>{contact.email}</a></p>
+	<p class="muted">Last updated: 20 December 2026.</p>
+</LegalLayout>

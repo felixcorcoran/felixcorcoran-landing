@@ -1,0 +1,64 @@
+---
+import LegalLayout from '../../layouts/LegalLayout.astro';
+import { contact } from '../../data/contact';
+---
+
+<LegalLayout
+	title="Privacy Policy — Nevulo publicador"
+	description="How Nevulo publicador uses YouTube API Services and the data it handles."
+	eyebrow="Nevulo publicador"
+	heading="Privacy Policy"
+>
+	<p>
+		This policy covers <a href="/nevulo-publicador">Nevulo publicador</a>, a personal tool that uses
+		<strong>YouTube API Services</strong>. Its only user is the owner of the YouTube channel «Nevulo Clips».
+	</p>
+
+	<h2>YouTube API Services</h2>
+	<p>
+		Nevulo publicador uses YouTube API Services. By using it you agree to be bound by the
+		<a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>. Google's handling of data is described
+		in the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.
+	</p>
+
+	<h2>What data it accesses</h2>
+	<ul>
+		<li>With the user's consent (Google OAuth 2.0), an access token for the user's own YouTube channel, with the
+			scopes <code>youtube.upload</code> and <code>youtube.readonly</code>.</li>
+		<li>The name of the user's channel, read once to confirm the right channel was connected.</li>
+		<li>The ID of each video it uploads.</li>
+	</ul>
+	<p>It does not access comments, analytics, subscribers or any data from other channels or users.</p>
+
+	<h2>How the data is used</h2>
+	<p>
+		Only to upload the user's own videos to the user's own channel, with the title, description and publishing
+		time the user set, and to avoid uploading the same video twice.
+	</p>
+
+	<h2>Where it is stored</h2>
+	<p>
+		Everything is stored only on the user's own computer: the OAuth refresh token in a local file, and the IDs of
+		uploaded videos in a local log. Nothing is stored on any server. Video IDs older than 30 days are no longer
+		needed and are deleted from the log.
+	</p>
+
+	<h2>Sharing</h2>
+	<p>
+		No data obtained through YouTube API Services is shared with, sold to or disclosed to any third party, and it
+		is not used for advertising or analytics. The tool sets no cookies and has no website component.
+	</p>
+
+	<h2>Revoking access and deleting data</h2>
+	<ul>
+		<li>You can revoke the tool's access at any time from your Google account security settings:
+			<a href="https://security.google.com/settings/security/permissions">https://security.google.com/settings/security/permissions</a>.</li>
+		<li>Deleting the tool's local secrets folder removes the stored token immediately.</li>
+		<li>To ask for any stored data to be deleted, write to <a href={`mailto:${contact.email}`}>{contact.email}</a>;
+			it is deleted within 7 days.</li>
+	</ul>
+
+	<h2>Contact</h2>
+	<p><a href={`mailto:${contact.email}`}>{contact.email}</a></p>
+	<p class="muted">Last updated: 20 December 2026.</p>
+</LegalLayout>
